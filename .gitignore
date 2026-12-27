@@ -1,0 +1,15 @@
+# Segredos: nunca versionar
+.env
+.env.*
+!.env.example
+
+# Dependências e arquivos gerados
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Editor e sistema
+.vscode/
+.DS_Store

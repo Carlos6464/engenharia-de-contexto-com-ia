@@ -1,0 +1,14 @@
+{
+  "name": "coders-pos-ia-mkd3",
+  "version": "1.0.0",
+  "scripts": {
+    "env:setup": "cp .env.example .env"
+  },
+  "type": "module",
+  "dependencies": {
+    "openai": "^7.82.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
