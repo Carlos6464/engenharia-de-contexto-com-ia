@@ -10,10 +10,13 @@
 
 ## 📚 Disciplinas
 
-| Disciplina | Projeto | Descrição |
-|---|---|---|
-| **01** | 🏦 [Atendimento Inteligente para Fintech](disciplina-01/versao-python/README.md) | Micro-capstone em Python: assistente que responde, recusa ou encaminha conforme as regras de negócio |
-| **01** | 👨‍🏫 [Versão guiada](disciplina-01/versao-guiada/) | Projeto em TypeScript feito em aula, com o professor. Serviu de ponto de partida para o capstone |
+| Disciplina | Situação | Micro-capstone (Python) | Versão guiada (TypeScript) |
+|:---:|:---:|---|---|
+| **01** | ✅ Concluída | 🏦 [Atendimento Inteligente para Fintech](disciplina-01/versao-python/README.md) | 👨‍🏫 [Projeto da aula](disciplina-01/versao-guiada/) |
+| **02** | 🚧 Em andamento | ⏳ Ainda não iniciado | 👨‍🏫 [Projeto da aula](disciplina-02/versao-guiada/), a partir da disciplina 01 |
+
+- **Versão guiada:** projeto feito em aula, com o professor.
+- **Micro-capstone:** projeto prático de cada disciplina, desenvolvido em Python.
 
 ## 🏦 Destaque: micro-capstone da disciplina 01
 
@@ -29,13 +32,16 @@ casos críticos, em três rodadas, com um total de 108 execuções.
 
 ```
 engenharia-de-contexto-com-ia/
-└── disciplina-01/
-    ├── versao-guiada/    # TypeScript, feita em aula
-    └── versao-python/    # micro-capstone
+├── disciplina-01/
+│   ├── versao-guiada/    # TypeScript, feita em aula
+│   └── versao-python/    # micro-capstone: atendimento para fintech
+└── disciplina-02/
+    ├── versao-guiada/    # continuação da versão guiada da disciplina 01
+    └── versao-python/    # micro-capstone, ainda não iniciado
 ```
 
-Cada disciplina tem sua própria pasta e fica como foi entregue. As instruções para executar o
-capstone estão no [README dele](disciplina-01/versao-python/README.md).
+Cada disciplina tem sua própria pasta e, depois de concluída, fica como foi entregue. As
+instruções para executar cada micro-capstone estão no README da pasta dele.
 
 ---
 
