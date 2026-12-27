@@ -6,11 +6,11 @@
 
 *Micro-Capstone da pós-graduação em IA*
 
-![Status](https://img.shields.io/badge/status-em_desenvolvimento-F59E0B?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-111827?style=for-the-badge)
-![Pydantic](https://img.shields.io/badge/Pydantic-2-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-9-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Status](docs/imagens/status.svg)
+![Python](docs/imagens/python.svg)
+![OpenAI](docs/imagens/openai.svg)
+![Pydantic](docs/imagens/pydantic.svg)
+![pytest](docs/imagens/pytest.svg)
 
 [Progresso](#-progresso) •
 [Arquitetura](#-arquitetura) •

@@ -4,6 +4,14 @@ Registro das mudanças do projeto, da mais recente para a mais antiga.
 
 ## 27/12/2026
 
+### Selos do README
+
+**Corrigido**
+
+- Os selos ficam em `docs/imagens/`. Antes vinham de um site externo, e alguns não
+  carregavam no GitHub.
+- O selo de status passou de "em desenvolvimento" para "concluído".
+
 ### Organização do repositório
 
 **Alterado**
